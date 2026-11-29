@@ -216,17 +216,70 @@
   display: block;
   width: auto;
   height: auto;
-  object-fit: contain;
   pointer-events: none;
   transition: filter 0.08s linear;
   opacity: 1;
   filter: brightness(0);
 }
 
+.lightning-header-subtitle {
+  object-fit: contain;
+}
+
 .lightning-header-title {
+  position: relative;
+  container-type: inline-size;
   width: min(78vw, 420px);
   max-width: 100%;
   margin-inline: auto;
+}
+
+.lightning-header-title img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* Small superscript marks on the stone wordmark; they share the parent brightness filter. */
+.wordmark-tm {
+  position: absolute;
+  font-family: ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  font-size: 2.8cqi;
+  line-height: 1;
+  letter-spacing: 0;
+  color: #d5dbe2;
+  pointer-events: none;
+  user-select: none;
+}
+
+.wordmark-tm-youneek {
+  left: 94.4%;
+  top: 6%;
+}
+
+.wordmark-tm-time {
+  left: 88.8%;
+  top: 48.8%;
+}
+
+.logo-hit.is-lit .wordmark-tm {
+  text-shadow: 0 0 4px #4dd2ff88, 0 0 10px #b84dff55;
+}
+
+/* Compact ™ after YouNeeK / Time in body and heading copy. */
+.brand-tm {
+  font-size: 0.55em;
+  font-weight: 600;
+  line-height: 0;
+  letter-spacing: 0;
+  text-transform: none;
+  margin-left: 0.04em;
+  position: relative;
+  top: -0.42em;
 }
 
 .lightning-header-subtitle {
