@@ -39,19 +39,22 @@ export default function ClockHeader() {
   return (
     <div className={`logo-hit relative w-full overflow-visible px-2 pt-3 pb-2 text-center ${lit ? 'is-lit' : ''}`}>
       {pass > 0 && <span key={pass} className="logo-lightning" aria-hidden="true" />}
-      <img
-        src="/black-lightning-youneek-time.png"
-        alt="YouNeeK Time"
-        className="lightning-header-title mx-auto"
-        draggable={false}
-      />
+      <div className="lightning-header-title mx-auto">
+        <img
+          src="/black-lightning-youneek-time.png"
+          alt="YouNeeK™ Time™"
+          draggable={false}
+        />
+        <span className="wordmark-tm wordmark-tm-youneek" aria-hidden="true">™</span>
+        <span className="wordmark-tm wordmark-tm-time" aria-hidden="true">™</span>
+      </div>
       <img
         src="/black-lightning-by-andrew.png"
         alt="by Andrew Gray"
         className="lightning-header-subtitle mx-auto"
         draggable={false}
       />
-      <h1 className="sr-only">YouNeeK Time</h1>
+      <h1 className="sr-only">YouNeeK™ Time™</h1>
       <p className="sr-only">by Andrew Gray</p>
     </div>
   );

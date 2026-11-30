@@ -1,3 +1,5 @@
+import { withProductName } from '@/components/ProductName';
+
 const GREEN = '#7CFF6B';
 
 const sections = [
@@ -37,11 +39,11 @@ export default function AboutSection() {
           <div key={section.title} className={index === 0 ? '' : 'border-t border-white/8 pt-6'}>
             <h2 className="font-mono text-sm uppercase tracking-[0.35em] sm:text-[15px]"
               style={{ color: GREEN, textShadow: `0 0 8px ${GREEN}88` }}>
-              {section.title}
+              {withProductName(section.title)}
             </h2>
 
             <p className="mt-4 max-w-[32rem] font-mono text-[13px] leading-8 tracking-[0.08em] text-white/45 sm:text-[14px]">
-              {section.body}
+              {withProductName(section.body)}
             </p>
 
             {section.points && (

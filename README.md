@@ -1,10 +1,10 @@
-# YouNeeK Time
+# YouNeeK™ Time™
 
 A minimal, stylish world clock and time widget — YouNeeK branded.
 
 ## About
 
-YouNeeK Time is a clean, dark-themed clock application with a custom YouNeeK design. Displays current time with elegant styling, configurable settings, and a widget mode for embedding or home screen use.
+YouNeeK™ Time™ is a clean, dark-themed clock application with a custom YouNeeK design. Displays current time with elegant styling, configurable settings, and a widget mode for embedding or home screen use.
 
 ## Features
 

@@ -8,6 +8,7 @@ import {
   getLunarMonthDays,
   lunarNoteKey,
 } from '@/lib/lunarCalendar';
+import { withProductName } from '@/components/ProductName';
 
 function readNote(index, day) {
   return localStorage.getItem(lunarNoteKey(index, day)) || '';
@@ -67,7 +68,7 @@ export default function Calendar() {
           <p className="mt-2 font-mono text-lg uppercase tracking-[0.2em]">{todayLunar.longLabel}</p>
           <p className="mt-1 font-mono text-sm text-white/70">{todayLunar.phase} · {todayLunar.illumination}% lit</p>
           <p className="mt-3 font-mono text-2xl tracking-widest text-[#7CFF6B]">{formatDigital(time, source)}</p>
-          <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.3em] text-white/40">YouNeeK time · device clock is only a sensor</p>
+          <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.3em] text-white/40">{withProductName('YouNeeK time')} · device clock is only a sensor</p>
         </section>
 
         <div className="flex items-center justify-between gap-2">
